@@ -1,0 +1,47 @@
+
+;; Function main (main, funcdef_no=23, decl_uid=2545, cgraph_uid=24, symbol_order=23) (executed once)
+
+int main ()
+{
+  int f;
+  int n;
+  int i;
+  int n.0_12;
+
+  <bb 2> [local count: 118111600]:
+  scanf ("%d", &n);
+  n.0_12 = n;
+  if (n.0_12 > 1)
+    goto <bb 5>; [89.00%]
+  else
+    goto <bb 7>; [11.00%]
+
+  <bb 5> [local count: 105119324]:
+
+  <bb 3> [local count: 955630225]:
+  # i_13 = PHI <i_9(6), 2(5)>
+  # f_14 = PHI <f_8(6), 1(5)>
+  f_8 = i_13 * f_14;
+  i_9 = i_13 + 1;
+  if (i_9 <= n.0_12)
+    goto <bb 6>; [89.00%]
+  else
+    goto <bb 8>; [11.00%]
+
+  <bb 8> [local count: 105119324]:
+  goto <bb 4>; [100.00%]
+
+  <bb 6> [local count: 850510901]:
+  goto <bb 3>; [100.00%]
+
+  <bb 7> [local count: 12992276]:
+
+  <bb 4> [local count: 118111600]:
+  # f_15 = PHI <f_8(8), 1(7)>
+  __printf_chk (1, "%d\n", f_15);
+  n ={v} {CLOBBER};
+  return 0;
+
+}
+
+

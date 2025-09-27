@@ -1,0 +1,155 @@
+
+;; Function main (null)
+;; enabled by -tree-original
+
+@1      statement_list   0   : @2       1   : @3      
+@2      bind_expr        type: @4       vars: @5       body: @6      
+@3      return_expr      type: @4       expr: @7      
+@4      void_type        name: @8       algn: 8       
+@5      var_decl         name: @9       type: @10      scpe: @11     
+                         srcp: main.c:4                size: @12     
+                         algn: 32       used: 1       
+@6      statement_list   0   : @13      1   : @14      2   : @15     
+                         3   : @16      4   : @17      5   : @18     
+                         6   : @19      7   : @20      8   : @21     
+@7      modify_expr      type: @10      op 0: @22      op 1: @23     
+@8      type_decl        name: @24      type: @4      
+@9      identifier_node  strg: i        lngt: 1       
+@10     integer_type     name: @25      size: @12      algn: 32      
+                         prec: 32       sign: signed   min : @26     
+                         max : @27     
+@11     function_decl    name: @28      type: @29      srcp: main.c:3      
+                         link: extern  
+@12     integer_cst      type: @30     int: 32
+@13     decl_expr        type: @4      
+@14     decl_expr        type: @4      
+@15     decl_expr        type: @4      
+@16     call_expr        type: @10      fn  : @31      0   : @32     
+                         1   : @33     
+@17     modify_expr      type: @10      op 0: @5       op 1: @34     
+@18     modify_expr      type: @10      op 0: @35      op 1: @36     
+@19     statement_list   0   : @37      1   : @38      2   : @39     
+                         3   : @40      4   : @41      5   : @42     
+                         6   : @43     
+@20     call_expr        type: @10      fn  : @44      0   : @45     
+                         1   : @35     
+@21     return_expr      type: @4       expr: @46     
+@22     result_decl      type: @10      scpe: @11      srcp: main.c:3      
+                         note: artificial              size: @12     
+                         algn: 32      
+@23     integer_cst      type: @10     int: 0
+@24     identifier_node  strg: void     lngt: 4       
+@25     type_decl        name: @47      type: @10     
+@26     integer_cst      type: @10     int: -2147483648
+@27     integer_cst      type: @10     int: 2147483647
+@28     identifier_node  strg: main     lngt: 4       
+@29     function_type    unql: @48      size: @49      algn: 8       
+                         retn: @10     
+@30     integer_type     name: @50      size: @51      algn: 128     
+                         prec: 128      sign: unsigned min : @52     
+                         max : @53     
+@31     addr_expr        type: @54      op 0: @55     
+@32     nop_expr         type: @56      op 0: @57     
+@33     addr_expr        type: @58      op 0: @59     
+@34     integer_cst      type: @10     int: 2
+@35     var_decl         name: @60      type: @10      scpe: @11     
+                         srcp: main.c:4                size: @12     
+                         algn: 32       used: 1       
+@36     integer_cst      type: @10     int: 1
+@37     goto_expr        type: @4       labl: @61     
+@38     label_expr       type: @4       name: @62     
+@39     modify_expr      type: @10      op 0: @35      op 1: @63     
+@40     modify_expr      type: @10      op 0: @5       op 1: @64     
+@41     label_expr       type: @4       name: @61     
+@42     cond_expr        type: @4       op 0: @65      op 1: @66     
+                         op 2: @67     
+@43     label_expr       type: @4       name: @68     
+@44     addr_expr        type: @69      op 0: @70     
+@45     nop_expr         type: @56      op 0: @71     
+@46     modify_expr      type: @10      op 0: @22      op 1: @23     
+@47     identifier_node  strg: int      lngt: 3       
+@48     function_type    size: @49      algn: 8        retn: @10     
+@49     integer_cst      type: @30     int: 8
+@50     identifier_node  strg: bitsizetype             lngt: 11      
+@51     integer_cst      type: @30     int: 128
+@52     integer_cst      type: @30     int: 0
+@53     integer_cst      type: @30     int: -1
+@54     pointer_type     size: @72      algn: 64       ptd : @73     
+@55     function_decl    name: @74      mngl: @75      type: @73     
+                         srcp: stdio.h:437             args: @76     
+                         body: undefined               link: extern  
+@56     pointer_type     qual:   r      unql: @77      size: @72     
+                         algn: 64       ptd : @78     
+@57     addr_expr        type: @79      op 0: @80     
+@58     pointer_type     size: @72      algn: 64       ptd : @10     
+@59     var_decl         name: @81      type: @10      scpe: @11     
+                         srcp: main.c:4                size: @12     
+                         algn: 32       used: 1       
+@60     identifier_node  strg: f        lngt: 1       
+@61     label_decl       type: @4       scpe: @11      srcp: main.c:9      
+                         note: artificial 
+@62     label_decl       type: @4       scpe: @11      srcp: main.c:9      
+                         note: artificial 
+@63     mult_expr        type: @10      op 0: @35      op 1: @5      
+@64     plus_expr        type: @10      op 0: @5       op 1: @36     
+@65     le_expr          type: @10      op 0: @5       op 1: @59     
+@66     goto_expr        type: @4       labl: @62     
+@67     goto_expr        type: @4       labl: @68     
+@68     label_decl       type: @4       scpe: @11      srcp: main.c:9      
+                         note: artificial 
+@69     pointer_type     size: @72      algn: 64       ptd : @82     
+@70     function_decl    name: @83      type: @82      srcp: stdio.h:356    
+                         args: @84      body: undefined 
+                         link: extern  
+@71     addr_expr        type: @85      op 0: @86     
+@72     integer_cst      type: @30     int: 64
+@73     function_type    size: @49      algn: 8        retn: @10     
+                         prms: @87     
+@74     identifier_node  strg: scanf    lngt: 5       
+@75     identifier_node  strg: *__isoc99_scanf         lngt: 15      
+@76     parm_decl        name: @88      type: @56      srcp: stdio.h:421    
+                         argt: @56      size: @72      algn: 64      
+                         used: 0       
+@77     pointer_type     size: @72      algn: 64       ptd : @78     
+@78     integer_type     qual: c        name: @89      unql: @90     
+                         size: @49      algn: 8        prec: 8       
+                         sign: signed   min : @91      max : @92     
+@79     pointer_type     size: @72      algn: 64       ptd : @93     
+@80     string_cst       type: @93     strg: %d       lngt: 3       
+@81     identifier_node  strg: n        lngt: 1       
+@82     function_type    size: @49      algn: 8        retn: @10     
+                         prms: @87     
+@83     identifier_node  strg: printf   lngt: 6       
+@84     parm_decl        name: @88      type: @56      srcp: stdio.h:356    
+                         argt: @56      size: @72      algn: 64      
+                         used: 0       
+@85     pointer_type     size: @72      algn: 64       ptd : @94     
+@86     string_cst       type: @94     strg: %d
+      lngt: 4       
+@87     tree_list        valu: @56     
+@88     identifier_node  strg: __format lngt: 8       
+@89     type_decl        name: @95      type: @90     
+@90     integer_type     name: @89      size: @49      algn: 8       
+                         prec: 8        sign: signed   min : @91     
+                         max : @92     
+@91     integer_cst      type: @90     int: -128
+@92     integer_cst      type: @90     int: 127
+@93     array_type       size: @96      algn: 8        elts: @90     
+                         domn: @97     
+@94     array_type       size: @12      algn: 8        elts: @90     
+                         domn: @98     
+@95     identifier_node  strg: char     lngt: 4       
+@96     integer_cst      type: @30     int: 24
+@97     integer_type     size: @72      algn: 64       prec: 64      
+                         sign: signed   min : @99      max : @100    
+@98     integer_type     size: @72      algn: 64       prec: 64      
+                         sign: signed   min : @99      max : @101    
+@99     integer_cst      type: @102    int: 0
+@100    integer_cst      type: @102    int: 2
+@101    integer_cst      type: @102    int: 3
+@102    integer_type     name: @103     size: @72      algn: 64      
+                         prec: 64       sign: unsigned min : @99     
+                         max : @104    
+@103    identifier_node  strg: sizetype lngt: 8       
+@104    integer_cst      type: @102    int: -1
+

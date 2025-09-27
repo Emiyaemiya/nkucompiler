@@ -1,0 +1,113 @@
+digraph "./O2-fdump-rtl-all-graph/main.c.317r.stack" {
+overlap=false;
+subgraph "cluster_main" {
+	style="dashed";
+	color="black";
+	label="main ()";
+	fn_23_basic_block_0 [shape=Mdiamond,style=filled,fillcolor=white,label="ENTRY"];
+
+	fn_23_basic_block_2 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:118111600\ \ \ \ 8:\ NOTE_INSN_BASIC_BLOCK\ 2\l\
+|\ \ \ \ 2:\ NOTE_INSN_FUNCTION_BEG\l\
+|\ \ \ 65:\ \{sp:DI=sp:DI-0x18;clobber\ flags:CC;clobber\ [scratch];\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+\ \ \ \ \ \ REG_CFA_ADJUST_CFA\ sp:DI=sp:DI-0x18\l\
+|\ \ \ 66:\ NOTE_INSN_PROLOGUE_END\l\
+|\ \ \ 12:\ di:DI=`*.LC0'\l\
+\ \ \ \ \ \ REG_EQUIV\ `*.LC0'\l\
+|\ \ \ \ 4:\ \{[sp:DI+0x8]=unspec[[0x28]]\ 79;ax:DI=0;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ 64:\ si:DI=sp:DI+0x4\l\
+|\ \ \ 15:\ ax:SI=call\ [`*__isoc99_scanf']\ argc:0\l\
+\ \ \ \ \ \ REG_DEAD\ di:DI\l\
+\ \ \ \ \ \ REG_DEAD\ si:DI\l\
+\ \ \ \ \ \ REG_UNUSED\ ax:SI\l\
+\ \ \ \ \ \ REG_CALL_DECL\ `*__isoc99_scanf'\l\
+|\ \ \ 16:\ cx:SI=[sp:DI+0x4]\l\
+|\ \ \ 19:\ flags:CCGC=cmp(cx:SI,0x1)\l\
+|\ \ \ 20:\ pc=\{(flags:CCGC\<=0)?L54:pc\}\l\
+\ \ \ \ \ \ REG_DEAD\ flags:CCGC\l\
+\ \ \ \ \ \ REG_BR_PROB\ 118111604\l\
+}"];
+
+	fn_23_basic_block_7 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:12992276\ \ \ 54:\ L54:\l\
+|\ \ \ 53:\ NOTE_INSN_BASIC_BLOCK\ 7\l\
+|\ \ \ \ 7:\ dx:SI=0x1\l\
+|\ \ \ 78:\ pc=L29\l\
+}"];
+
+	fn_23_basic_block_3 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:105119324\ \ \ 21:\ NOTE_INSN_BASIC_BLOCK\ 3\l\
+|\ \ \ 22:\ \{cx:SI=cx:SI+0x1;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ \ 5:\ dx:SI=0x1\l\
+\ \ \ \ \ \ REG_EQUAL\ 0x1\l\
+|\ \ \ \ 6:\ ax:SI=0x2\l\
+\ \ \ \ \ \ REG_EQUAL\ 0x2\l\
+}"];
+
+	fn_23_basic_block_4 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:955630225\ \ \ 26:\ L26:\l\
+|\ \ \ 23:\ NOTE_INSN_BASIC_BLOCK\ 4\l\
+|\ \ \ 24:\ \{dx:SI=dx:SI*ax:SI;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ 25:\ \{ax:SI=ax:SI+0x1;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ 27:\ flags:CCZ=cmp(cx:SI,ax:SI)\l\
+|\ \ \ 28:\ pc=\{(flags:CCZ!=0)?L26:pc\}\l\
+\ \ \ \ \ \ REG_DEAD\ flags:CCZ\l\
+\ \ \ \ \ \ REG_BR_PROB\ 955630228\l\
+}"];
+
+	fn_23_basic_block_5 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:118111600\ \ \ 29:\ L29:\l\
+|\ \ \ 30:\ NOTE_INSN_BASIC_BLOCK\ 5\l\
+|\ \ \ 76:\ \{ax:DI=0;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ 32:\ si:DI=`*.LC1'\l\
+\ \ \ \ \ \ REG_EQUIV\ `*.LC1'\l\
+|\ \ \ 34:\ di:SI=0x1\l\
+|\ \ \ 36:\ ax:SI=call\ [`__printf_chk']\ argc:0\l\
+\ \ \ \ \ \ REG_DEAD\ di:SI\l\
+\ \ \ \ \ \ REG_DEAD\ si:DI\l\
+\ \ \ \ \ \ REG_DEAD\ dx:SI\l\
+\ \ \ \ \ \ REG_UNUSED\ ax:SI\l\
+\ \ \ \ \ \ REG_CALL_DECL\ `__printf_chk'\l\
+|\ \ \ 42:\ \{flags:CCZ=unspec[[sp:DI+0x8],[0x28]]\ 80;clobber\ ax:DI;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ ax:DI\l\
+|\ \ \ 43:\ pc=\{(flags:CCZ!=0)?L77:pc\}\l\
+\ \ \ \ \ \ REG_DEAD\ flags:CCZ\l\
+\ \ \ \ \ \ REG_BR_PROB\ 429500\l\
+}"];
+
+	fn_23_basic_block_8 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:47245\ \ \ 77:\ L77:\l\
+|\ \ \ 55:\ NOTE_INSN_BASIC_BLOCK\ 8\l\
+|\ \ \ 44:\ call\ [`__stack_chk_fail']\ argc:0\l\
+\ \ \ \ \ \ REG_CALL_DECL\ `__stack_chk_fail'\l\
+\ \ \ \ \ \ REG_ARGS_SIZE\ 0\l\
+\ \ \ \ \ \ REG_NORETURN\ 0\l\
+\ \ \ \ \ \ REG_EH_REGION\ 0\l\
+}"];
+
+	fn_23_basic_block_6 [shape=record,style=filled,fillcolor=lightpink,label="{COUNT:118064355\ \ \ 56:\ NOTE_INSN_BASIC_BLOCK\ 6\l\
+|\ \ \ 75:\ \{ax:DI=0;clobber\ flags:CC;\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+|\ \ \ 80:\ NOTE_INSN_EPILOGUE_BEG\l\
+|\ \ \ 68:\ \{sp:DI=sp:DI+0x18;clobber\ flags:CC;clobber\ [scratch];\}\l\
+\ \ \ \ \ \ REG_UNUSED\ flags:CC\l\
+\ \ \ \ \ \ REG_CFA_ADJUST_CFA\ sp:DI=sp:DI+0x18\l\
+|\ \ \ 48:\ use\ ax:SI\l\
+|\ \ \ 69:\ simple_return\l\
+}"];
+
+	fn_23_basic_block_1 [shape=Mdiamond,style=filled,fillcolor=white,label="EXIT"];
+
+	fn_23_basic_block_0:s -> fn_23_basic_block_2:n [style="solid,bold",color=blue,weight=100,constraint=true,label="[100%]"];
+	fn_23_basic_block_2:s -> fn_23_basic_block_3:n [style="solid,bold",color=blue,weight=100,constraint=true,label="[89%]"];
+	fn_23_basic_block_2:s -> fn_23_basic_block_7:n [style="solid,bold",color=black,weight=10,constraint=true,label="[11%]"];
+	fn_23_basic_block_3:s -> fn_23_basic_block_4:n [style="solid,bold",color=blue,weight=100,constraint=true,label="[100%]"];
+	fn_23_basic_block_4:s -> fn_23_basic_block_4:n [style="dotted,bold",color=blue,weight=10,constraint=false,label="[89%]"];
+	fn_23_basic_block_4:s -> fn_23_basic_block_5:n [style="solid,bold",color=blue,weight=100,constraint=true,label="[11%]"];
+	fn_23_basic_block_5:s -> fn_23_basic_block_6:n [style="solid,bold",color=blue,weight=100,constraint=true,label="[99%]"];
+	fn_23_basic_block_5:s -> fn_23_basic_block_8:n [style="solid,bold",color=black,weight=10,constraint=true,label="[0%]"];
+	fn_23_basic_block_6:s -> fn_23_basic_block_1:n [style="solid,bold",color=black,weight=10,constraint=true,label="[100%]"];
+	fn_23_basic_block_7:s -> fn_23_basic_block_5:n [style="solid,bold",color=black,weight=10,constraint=true,label="[100%]"];
+	fn_23_basic_block_0:s -> fn_23_basic_block_1:n [style="invis",constraint=true];
+}
+}
