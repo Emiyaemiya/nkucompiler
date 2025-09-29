@@ -1,0 +1,40 @@
+int array_average(int arr[], int size) {
+    int sum = 0;
+    int i = 0;
+    
+    while (i < size) {
+        sum = sum + arr[i];
+        i = i + 1;
+    }
+    return sum / size;
+}
+
+int main() {
+    int numbers[5];
+    int avg;
+    int input;
+    
+    // 初始化数组
+    numbers[0] = 10;
+    numbers[1] = 20;
+    numbers[2] = 30;
+    numbers[3] = 40;
+    numbers[4] = 50;
+    
+    // 计算平均值
+    avg = array_average(numbers, 5);
+    
+    // 获取输入
+    input = getint();
+    
+    // 判断并输出对应的ASCII字符
+    if (input > avg) {
+        putch(62);  // '>' 的ASCII码
+    } else if (input < avg) {
+        putch(60);  // '<' 的ASCII码
+    } else {
+        putch(61);  // '=' 的ASCII码
+    }
+    
+    return 0;
+}
